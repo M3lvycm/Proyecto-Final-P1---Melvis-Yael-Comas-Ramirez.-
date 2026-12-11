@@ -1,0 +1,28 @@
+# Datos de conexión con contraseñas: nunca se suben (use .env.example como guía)
+.env
+*.env
+!.env.example
+bd.properties
+
+# Archivos compilados
+bin/
+out/
+build/
+*.class
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración personal de los editores (Eclipse e IntelliJ)
+.settings/
+.metadata/
+.idea/
+*.iml
+
+# Registros y temporales
+*.log
+*.tmp
+
+# Configuración local del editor (VS Code)
+.vscode/
